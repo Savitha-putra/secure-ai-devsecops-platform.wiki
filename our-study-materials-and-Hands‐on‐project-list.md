@@ -1,28 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>🚀 Secure AI DevSecOps Platform – Student Learning Hub</span></h1><p><span>Welcome to the </span><strong><span>Secure AI DevSecOps Platform Learning Hub!</span></strong></p><p><span>This page brings together the learning roadmaps, online practice environments, cloud training, project ideas and technical challenges required to develop practical DevOps and MLOps skills.</span></p><p><span>Our objective is simple:</span></p><p><strong><span>Learn the concepts. Practise the commands. Build real projects. Troubleshoot failures. Develop engineering skills.</span></strong></p><div><hr></div><h2><span>🗺️ 1. Learning Roadmaps</span></h2><p><span>Start by understanding what you need to learn and the order in which you should develop your skills.</span></p>
-Technology | Learning Resource
--- | --
-DevOps | DevOps Roadmap
-Linux | Linux Roadmap
-Git & GitHub | Git & GitHub Roadmap
-Terraform | Terraform Roadmap
-DevOps Projects | DevOps Project Ideas
-All Learning Paths | roadmap.sh Dashboard
 
-<h3><span>Maintain Your Technical Portfolio</span></h3><p><span>Every student should maintain a GitHub repository containing:</span></p><ul><li><p><span>Practical exercises and solutions.</span></p></li><li><p><span>Shell scripts and automation.</span></p></li><li><p><span>Dockerfiles and Kubernetes manifests.</span></p></li><li><p><span>Terraform configurations.</span></p></li><li><p><span>CI/CD pipeline definitions.</span></p></li><li><p><span>Project architecture diagrams.</span></p></li><li><p><span>Screenshots of implementations.</span></p></li><li><p><span>Troubleshooting notes and solutions.</span></p></li></ul><h3><span>Our Learning Philosophy</span></h3><p><strong><span>Don't measure your learning by the number of videos watched. Measure it by what you can independently build, deploy, troubleshoot and explain.</span></strong></p><p><span>In real-world engineering, deployments fail, containers crash, pipelines break and infrastructure becomes unhealthy.</span></p><p><span>Your ability to investigate problems, identify root causes, resolve issues and prevent recurrence is what makes you a good engineer.</span></p><div><hr></div><h1><span>🎯 Learn. Build. Secure. Automate.</span></h1><p><strong><span>Your journey from learning fundamentals to becoming a DevOps, DevSecOps and AI Platform Engineer starts with consistent hands-on practice.</span></strong></p><p><span>Happy Learning &amp; Happy Engineering! 🚀</span></p><p><em><span>Secure AI DevSecOps Platform – Practical Learning. Real-World Engineering.</span></em></p></body></html><!--EndFragment-->
-</body>
-</html># 🚀 Secure AI DevSecOps Platform – Student Learning Hub
-
-Welcome to the **Secure AI DevSecOps Platform Learning Hub!**
-
-This page brings together the learning roadmaps, online practice environments, cloud training, project ideas and technical challenges required to develop practical DevOps and MLOps skills.
-
-Our objective is simple:
-
-**Learn the concepts. Practise the commands. Build real projects. Troubleshoot failures. Develop engineering skills.**
-
----
 
 ## 🗺️ 1. Learning Roadmaps
 
@@ -53,10 +29,6 @@ You don't always need to install software on your laptop to start learning. Thes
 |---|---|---|
 | Killercoda | Linux, Docker, Kubernetes and DevOps labs | [[Open Labs](https://killercoda.com/)](https://killercoda.com/) |
 | KodeKloud Engineer | Real-world DevOps tasks and challenges | [[Practice](https://engineer.kodekloud.com/practice)](https://engineer.kodekloud.com/practice) |
-| OverTheWire Bandit | Linux commands, SSH and permissions | [[Start Challenges](https://overthewire.org/wargames/bandit/)](https://overthewire.org/wargames/bandit/) |
-| JSLinux | Linux environments in your browser | [[Open JSLinux](https://bellard.org/jslinux/)](https://bellard.org/jslinux/) |
-| Linux Journey | Linux fundamentals | [[Start Learning](https://linuxjourney.com/)](https://linuxjourney.com/) |
-| ExplainShell | Understand Linux commands and arguments | [[Explore Commands](https://explainshell.com/)](https://explainshell.com/) |
 
 ### Git & GitHub Interactive Learning
 
@@ -90,28 +62,6 @@ Explore structured learning resources, courses and guided cloud labs.
 
 [[Google Cloud Free Program](https://cloud.google.com/free)](https://cloud.google.com/free)
 
-### Recommended Topics
-
-- Compute Engine – Virtual Machines
-- VPC – Virtual Private Cloud
-- Cloud Storage
-- IAM – Identity and Access Management
-- Cloud Logging and Monitoring
-- Google Kubernetes Engine (GKE)
-- Cloud networking and firewall rules
-
-**Cloud safety rules:**
-
-1. Check pricing before creating resources.
-2. Configure billing budgets and alerts.
-3. Understand free-tier eligibility and usage limits.
-4. Delete unused resources.
-5. Never expose credentials or service account keys.
-6. Follow least-privilege access principles.
-
-**Important:** Free-tier eligibility does not mean every cloud service is free. Always verify potential charges before deploying resources.
-
----
 
 ## 🏗️ 4. Real-World DevOps Projects
 
@@ -152,13 +102,7 @@ For every project:
 
 ---
 
-## 🔥 5. Structured Learning Challenges
 
-Use these challenges to develop consistency and practical engineering experience.
-
-### 100 Days of DevOps Challenge
-
-<badge color="success">100 Days</badge>
 
 [[Start with KodeKloud Engineer](https://engineer.kodekloud.com/practice)](https://engineer.kodekloud.com/practice)
 
