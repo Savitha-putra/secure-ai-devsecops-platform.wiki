@@ -62,16 +62,6 @@ Explore structured learning resources, courses and guided cloud labs.
 
 [[Google Cloud Free Program](https://cloud.google.com/free)](https://cloud.google.com/free)
 
-
-## 🏗️ 4. Real-World DevOps Projects
-
-The objective is to combine the technologies you learn and build working solutions.
-
-**Explore project ideas:**
-
-- [[roadmap.sh – DevOps Projects](https://roadmap.sh/devops/projects)](https://roadmap.sh/devops/projects)
-- [[roadmap.sh – Learning Dashboard](https://roadmap.sh/dashboard)](https://roadmap.sh/dashboard)
-
 ### Suggested Project Categories
 
 | Project | Skills Involved |
